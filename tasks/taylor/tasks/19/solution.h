@@ -6,7 +6,7 @@
 
 long double Func(long double x) {
     return coshl(x);
-}
+} 
 
 int Task(void) {
     int parts = 0;
